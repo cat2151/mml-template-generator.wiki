@@ -10,6 +10,6 @@
 
 * ※1 : MMLコンパイル後の音楽データファイルの拡張子
 * ※2 : "演奏可"のものは、Windows単体でMMLコンパイルから演奏まで完結できる。×は別途ハードウェアが必要
-* ※3 : MMLtemplateGeneratorの対応状況
+* ※3 : [MMLtemplateGenerator](http://cat2151.github.io/MML-template-generator/)の対応状況
 * ※4 : MMLtemplateGeneratorの中間MMLはSiONフォーマットなのでSiONで鳴らせる
 * ※5 : FLASH未対応ブラウザでは鳴らない
