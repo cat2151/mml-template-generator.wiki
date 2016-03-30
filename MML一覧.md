@@ -10,6 +10,10 @@
 | NSD.Lib       |NSF | 演奏可 | 対応 |  |
 | MXDRV | MDX | 演奏可 | 対応 ||
 | NRTDRV | NRD | 演奏可※6 | 対応 ||
+| GBMC | GBC | 演奏可 | 対応 ||
+| HuSIC | HES | 演奏可 | 対応 ||
+| PicoMML | - | 不可 | 対応 ||
+| サクラ | MID | 演奏可 | 対応 ||
 
 * ※1 : MMLコンパイル後の音楽データファイルの拡張子
 * ※2 : "演奏可"のものは、Windows単体でMMLコンパイルから演奏まで完結できる。×は別途ハードウェアが必要
@@ -17,6 +21,7 @@
 * ※4 : MMLtemplateGeneratorの中間MMLはSiONフォーマットなのでSiONで鳴らせる
 * ※5 : FLASH未対応ブラウザでは鳴らない
 * ※6 : 公式インストール手順どおりにインストールするだけでWindows上でコンパイルから演奏まで可能
+* ※7 : テキスト音楽「サクラ」
 
 # MMLごとの情報ページ一覧
 
@@ -28,5 +33,9 @@
 | NSD.Lib       | http://shaw.la.coocan.jp/nsdl/ |2016/03/18 |
 | MXDRV | http://gorry.haun.org/mx/ |2016/03/18 |
 | NRTDRV | http://nrtdrv.sakura.ne.jp/ | 2016/03/18 |
+| GBMC | http://www.geocities.jp/submarine600/html/sounddriver.html | 2016/03/30 |
+| HuSIC | http://prgterrace.wiki.fc2.com/wiki/HuSIC | 2016/03/30 |
+| PicoMML | [https://itunes.apple.com/jp/app/...](https://itunes.apple.com/jp/app/id442345463?mt=8&ign-mpt=uo%3D4) | 2016/03/30 |
+| テキスト音楽「サクラ」 | http://oto.chu.jp/top/ | 2016/03/30 |
 
 * ※1 : 公式が見つからないものは適宜代替ページを記載
