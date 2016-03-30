@@ -10,10 +10,10 @@
 | NSD.Lib       |NSF | 演奏可 | 対応 |  |
 | MXDRV | MDX | 演奏可 | 対応 ||
 | NRTDRV | NRD | 演奏可※6 | 対応 ||
-| GBMC | GBC | 演奏可 | 対応 ||
-| HuSIC | HES | 演奏可 | 対応 ||
+| GBMC | GBC | 演奏可※7 | 対応 ||
+| HuSIC | HES | 演奏可※7 | 対応 ||
 | PicoMML | - | 不可 | 対応 ||
-| サクラ | MID | 演奏可 | 対応 ||
+| テキスト音楽「サクラ」 | MID | 演奏可 | 対応 ||
 
 * ※1 : MMLコンパイル後の音楽データファイルの拡張子
 * ※2 : "演奏可"のものは、Windows単体でMMLコンパイルから演奏まで完結できる。×は別途ハードウェアが必要
@@ -21,7 +21,7 @@
 * ※4 : MMLtemplateGeneratorの中間MMLはSiONフォーマットなのでSiONで鳴らせる
 * ※5 : [FLASH未対応ブラウザではPico.js + Sionic.jsで鳴らせる](http://cat2151.github.io/MML-editor/#?p=uDritZeglkEVuAtkrisSriiuF)
 * ※6 : 公式インストール手順どおりにインストールするだけでWindows上でコンパイルから演奏まで可能
-* ※7 : テキスト音楽「サクラ」
+* ※7 : インストールはアーカイブ展開すれば完了。bat実行のみでMMLコンパイル可能。適宜プレイヤで演奏可能
 
 # MMLごとの情報ページ一覧
 
