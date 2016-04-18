@@ -10,7 +10,7 @@
 | NSD.Lib       |NSF | 演奏可 | 対応 |  |
 | MXDRV | MDX | 演奏可 | 対応 ||
 | NRTDRV | NRD | 演奏可※6 | 対応 ||
-| GBMC | GBC | 演奏可※7 | 対応 ||
+| GBMC | GBS | 演奏可※7 | 対応 ||
 | HuSIC | HES | 演奏可※7 | 対応 ||
 | PicoMML | - | 不可 | 対応 ||
 | テキスト音楽「サクラ」 | MID | 演奏可 | 対応 ||
