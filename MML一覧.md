@@ -8,6 +8,7 @@
 | MCK   | NSF | 演奏可 |    対応 | ppmck exを含む   |
 | OFGS2     |NSF | 演奏可 | 対応 |     |
 | NSD.Lib       |NSF | 演奏可 | 対応 |  |
+| MGSC       |MGS | 演奏可 | 対応 |  |
 | MXDRV | MDX | 演奏可 | 対応 ||
 | NRTDRV | NRD | 演奏可※6 | 対応 ||
 | GBMC | GBS | 演奏可※7 | 対応 ||
@@ -31,6 +32,7 @@
 | MCK   | http://wikiwiki.jp/mck/ |2016/03/18 |
 | OFGS2     |   http://offgao.net/ofgs/  |2016/03/18 |
 | NSD.Lib       | http://shaw.la.coocan.jp/nsdl/ |2016/03/18 |
+| MGSC | https://msxplay.com/editor.html | 2020/07/25 |
 | MXDRV | http://gorry.haun.org/mx/ |2016/03/18 |
 | NRTDRV | http://nrtdrv.sakura.ne.jp/ | 2016/03/18 |
 | GBMC | [http://www.geocities.jp/submarine600/html/...](http://www.geocities.jp/submarine600/html/sounddriver.html) | 2016/03/30 |
